@@ -1,0 +1,6 @@
+/Users/joeyclausen/Career/Code Resources/Repos/Git/PenfoldsPlace/the-challenge/HealthMonitor.Data/obj/Debug/net9.0/HealthMonitor.Data.GeneratedMSBuildEditorConfig.editorconfig
+/Users/joeyclausen/Career/Code Resources/Repos/Git/PenfoldsPlace/the-challenge/HealthMonitor.Data/obj/Debug/net9.0/HealthMonitor.Data.AssemblyInfoInputs.cache
+/Users/joeyclausen/Career/Code Resources/Repos/Git/PenfoldsPlace/the-challenge/HealthMonitor.Data/obj/Debug/net9.0/HealthMonitor.Data.AssemblyInfo.cs
+/Users/joeyclausen/Career/Code Resources/Repos/Git/PenfoldsPlace/the-challenge/HealthMonitor.Data/obj/Debug/net9.0/HealthMonitor.Data.csproj.CoreCompileInputs.cache
+/Users/joeyclausen/Career/Code Resources/Repos/Git/PenfoldsPlace/the-challenge/HealthMonitor.Data/obj/Debug/net9.0/HealthMonitor.Data.sourcelink.json
+/Users/joeyclausen/Career/Code Resources/Repos/Git/PenfoldsPlace/the-challenge/HealthMonitor.Data/obj/Debug/net9.0/HealthMonitor.Data.csproj.AssemblyReference.cache

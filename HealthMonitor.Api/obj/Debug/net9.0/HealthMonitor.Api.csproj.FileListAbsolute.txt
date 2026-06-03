@@ -1,0 +1,8 @@
+/Users/joeyclausen/Career/Code Resources/Repos/Git/PenfoldsPlace/the-challenge/HealthMonitor.Api/obj/Debug/net9.0/HealthMonitor.Api.csproj.AssemblyReference.cache
+/Users/joeyclausen/Career/Code Resources/Repos/Git/PenfoldsPlace/the-challenge/HealthMonitor.Api/obj/Debug/net9.0/HealthMonitor.Api.GeneratedMSBuildEditorConfig.editorconfig
+/Users/joeyclausen/Career/Code Resources/Repos/Git/PenfoldsPlace/the-challenge/HealthMonitor.Api/obj/Debug/net9.0/HealthMonitor.Api.AssemblyInfoInputs.cache
+/Users/joeyclausen/Career/Code Resources/Repos/Git/PenfoldsPlace/the-challenge/HealthMonitor.Api/obj/Debug/net9.0/HealthMonitor.Api.AssemblyInfo.cs
+/Users/joeyclausen/Career/Code Resources/Repos/Git/PenfoldsPlace/the-challenge/HealthMonitor.Api/obj/Debug/net9.0/HealthMonitor.Api.csproj.CoreCompileInputs.cache
+/Users/joeyclausen/Career/Code Resources/Repos/Git/PenfoldsPlace/the-challenge/HealthMonitor.Api/obj/Debug/net9.0/HealthMonitor.Api.MvcApplicationPartsAssemblyInfo.cs
+/Users/joeyclausen/Career/Code Resources/Repos/Git/PenfoldsPlace/the-challenge/HealthMonitor.Api/obj/Debug/net9.0/HealthMonitor.Api.MvcApplicationPartsAssemblyInfo.cache
+/Users/joeyclausen/Career/Code Resources/Repos/Git/PenfoldsPlace/the-challenge/HealthMonitor.Api/obj/Debug/net9.0/HealthMonitor.Api.sourcelink.json
