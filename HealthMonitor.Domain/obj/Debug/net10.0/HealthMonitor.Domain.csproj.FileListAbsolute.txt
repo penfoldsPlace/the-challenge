@@ -1,0 +1,12 @@
+/Users/joeyclausen/Career/Code Resources/Repos/Git/PenfoldsPlace/the-challenge/HealthMonitor.Domain/bin/Debug/net10.0/HealthMonitor.Domain.deps.json
+/Users/joeyclausen/Career/Code Resources/Repos/Git/PenfoldsPlace/the-challenge/HealthMonitor.Domain/bin/Debug/net10.0/HealthMonitor.Domain.dll
+/Users/joeyclausen/Career/Code Resources/Repos/Git/PenfoldsPlace/the-challenge/HealthMonitor.Domain/bin/Debug/net10.0/HealthMonitor.Domain.pdb
+/Users/joeyclausen/Career/Code Resources/Repos/Git/PenfoldsPlace/the-challenge/HealthMonitor.Domain/obj/Debug/net10.0/HealthMonitor.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/Users/joeyclausen/Career/Code Resources/Repos/Git/PenfoldsPlace/the-challenge/HealthMonitor.Domain/obj/Debug/net10.0/HealthMonitor.Domain.AssemblyInfoInputs.cache
+/Users/joeyclausen/Career/Code Resources/Repos/Git/PenfoldsPlace/the-challenge/HealthMonitor.Domain/obj/Debug/net10.0/HealthMonitor.Domain.AssemblyInfo.cs
+/Users/joeyclausen/Career/Code Resources/Repos/Git/PenfoldsPlace/the-challenge/HealthMonitor.Domain/obj/Debug/net10.0/HealthMonitor.Domain.csproj.CoreCompileInputs.cache
+/Users/joeyclausen/Career/Code Resources/Repos/Git/PenfoldsPlace/the-challenge/HealthMonitor.Domain/obj/Debug/net10.0/HealthMonitor.Domain.sourcelink.json
+/Users/joeyclausen/Career/Code Resources/Repos/Git/PenfoldsPlace/the-challenge/HealthMonitor.Domain/obj/Debug/net10.0/HealthMonitor.Domain.dll
+/Users/joeyclausen/Career/Code Resources/Repos/Git/PenfoldsPlace/the-challenge/HealthMonitor.Domain/obj/Debug/net10.0/refint/HealthMonitor.Domain.dll
+/Users/joeyclausen/Career/Code Resources/Repos/Git/PenfoldsPlace/the-challenge/HealthMonitor.Domain/obj/Debug/net10.0/HealthMonitor.Domain.pdb
+/Users/joeyclausen/Career/Code Resources/Repos/Git/PenfoldsPlace/the-challenge/HealthMonitor.Domain/obj/Debug/net10.0/ref/HealthMonitor.Domain.dll
